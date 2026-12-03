@@ -6,6 +6,10 @@ permalink: /guestbook/
 description: Leave a public note or ask a question about the site.
 ---
 
+{% if site.waline_server_url and site.waline_server_url != empty %}
+{% include anonymous-comments.liquid %}
+{% else %}
+
 <div data-lang-en markdown="1">
 
 Questions about my research, field notes, or datasets are welcome. Messages are public and require a GitHub account.
@@ -21,3 +25,5 @@ Questions about my research, field notes, or datasets are welcome. Messages are 
 [发表公开留言](https://github.com/HaoRuixian/HaoRuixian.github.io/issues/new?title=Guestbook%3A%20) · [查看已有留言](https://github.com/HaoRuixian/HaoRuixian.github.io/issues?q=is%3Aissue+Guestbook+in%3Atitle)
 
 </div>
+
+{% endif %}

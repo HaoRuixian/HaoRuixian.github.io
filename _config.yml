@@ -13,6 +13,7 @@ description: > # the ">" symbol means to ignore newlines until "footer_text:"
   tropospheric delay modeling, atmospheric water vapor, GNSS water vapor
   tomography, and GNSS reflectometry for water-level and sea-surface monitoring.
 footer_text: ""
+waline_server_url: "" # HTTPS URL of the site's Waline backend
 keywords: "Ruixian Hao, GNSS meteorology, tropospheric delay, water vapor tomography, GNSS reflectometry, GNSS-MR, GNSS-IR, atmospheric remote sensing" # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)

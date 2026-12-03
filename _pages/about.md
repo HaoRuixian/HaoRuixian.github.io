@@ -9,7 +9,7 @@ subtitle: >
 
 profile:
   align: right
-  image: profile_ruixian_hao_2026.jpg
+  image: profile_ruixian_hao_full.jpg
   image_circular: false # crops the image to make it circular
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
