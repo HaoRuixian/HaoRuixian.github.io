@@ -2,6 +2,19 @@
  * Footer styles
  ******************************************************************************/
 
+footer[role="contentinfo"] {
+  .footer-guestbook,
+  .footer-guestbook span,
+  #busuanzi_container_site_uv,
+  #busuanzi_container_site_uv span {
+    color: var(--global-footer-text-color) !important;
+  }
+
+  .footer-guestbook {
+    text-decoration: underline;
+  }
+}
+
 footer.fixed-bottom {
   background-color: var(--global-footer-bg-color);
   font-size: 0.75rem;
