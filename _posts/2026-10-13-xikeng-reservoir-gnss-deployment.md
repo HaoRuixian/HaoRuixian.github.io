@@ -8,6 +8,9 @@ tags: [GNSS-IR, water-level monitoring, field deployment]
 categories: research-projects
 thumbnail: /assets/img/blog/xikeng-reservoir-installation.webp
 related_posts: false
+_styles: |
+  .blog-figure { width: min(88%, 560px); margin: 1.5rem auto; text-align: center; }
+  .blog-figure img { width: auto; max-width: 100%; max-height: 460px; height: auto; object-fit: contain; }
 ---
 
 <div data-lang-en markdown="1">
@@ -26,6 +29,22 @@ On October 13, 2026, we installed GNSS observation equipment at a water-level st
   <img class="img-fluid rounded" src="{{ '/assets/img/blog/xikeng-reservoir-location.webp' | relative_url }}" alt="Satellite view showing station GG01 at Xikeng Reservoir" loading="lazy">
   <figcaption class="caption"><span data-lang-en>Station location at Xikeng Reservoir (GG01).</span><span data-lang-zh>西坑水库站点位置（GG01）。</span></figcaption>
 </figure>
+
+<div data-lang-en markdown="1">
+
+## What we plan to check
+
+At a site where water level changes slowly, short-term scatter in retrieved height can be easier to spot. The next step is to check data continuity and identify satellite tracks whose reflection footprints fall on the reservoir. Where comparable water-level records are available, they can help distinguish small changes in reservoir level from variability in the GNSS retrievals.
+
+</div>
+
+<div data-lang-zh markdown="1">
+
+## 后续观测计划
+
+水位缓慢变化时，反演序列中的短时波动更容易观察。后续会先检查观测数据是否连续，再筛选反射区域落在库区水面的卫星弧段。如果能取得同期水位站记录，还可以对照分析，区分实际水位的小幅变化与 GNSS 反演波动。
+
+</div>
 
 <div data-lang-en markdown="1">
 

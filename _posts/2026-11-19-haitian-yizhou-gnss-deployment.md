@@ -8,6 +8,9 @@ tags: [GNSS-IR, sea-level monitoring, field deployment]
 categories: research-projects
 thumbnail: /assets/img/blog/haitian-yizhou-antennas.webp
 related_posts: false
+_styles: |
+  .blog-figure { width: min(88%, 560px); margin: 1.5rem auto; text-align: center; }
+  .blog-figure img { width: auto; max-width: 100%; max-height: 460px; height: auto; object-fit: contain; }
 ---
 
 <div data-lang-en markdown="1">
@@ -26,6 +29,22 @@ On November 19, 2026, my labmate Ruizhe Lü and I installed a four-antenna GNSS 
   <img class="img-fluid rounded" src="{{ '/assets/img/blog/haitian-yizhou-antennas.webp' | relative_url }}" alt="Annotated four-antenna array at Haitian Yizhou" loading="lazy">
   <figcaption class="caption"><span data-lang-en>The four-antenna array, with polarization and the cast-aluminum ground plane marked.</span><span data-lang-zh>四天线布设，图中标出了各天线的极化方式与铸铝底壳。</span></figcaption>
 </figure>
+
+<div data-lang-en markdown="1">
+
+## What we plan to check
+
+The upper RHCP antenna with the aluminum ground plane provides a candidate reference for direct signals, while the lower LHCP antenna is intended to capture the reflected component more strongly. Comparing these channels with the other two RHCP antennas can help distinguish the effects of polarization, shielding, and mounting geometry. An initial check will be to compare signal strength and data continuity across the four channels before evaluating the sea-surface-height retrievals.
+
+</div>
+
+<div data-lang-zh markdown="1">
+
+## 后续观测计划
+
+带铝制底壳的上方右旋天线可作为直射信号参考，下方左旋天线则用于增强对水面反射分量的接收。将这对天线与另外两副右旋天线的观测作对比，可以进一步考察极化方式、底壳屏蔽和安装几何对信号的影响。后续会先检查四路观测的信号强度与数据连续性，再评估不同组合的海面高反演表现。
+
+</div>
 
 <div data-lang-en markdown="1">
 
