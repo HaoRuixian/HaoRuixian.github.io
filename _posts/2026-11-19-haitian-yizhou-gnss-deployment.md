@@ -15,11 +15,15 @@ _styles: |
 
 <div data-lang-en markdown="1">
 
+Related project: [Dual-Antenna GNSS-R Water-Level Retrieval]({{ '/projects/dual-antenna-gnss-r-water-level/' | relative_url }})
+
 On November 19, 2026, my labmate Ruizhe Lü and I installed a four-antenna GNSS system at Haitian Yizhou on the Hangzhou Bay Bridge. The installation gives us a site to test GNSS-based sea-surface-height retrieval using several antenna configurations.
 
 </div>
 
 <div data-lang-zh markdown="1">
+
+相关项目：[双天线GNSS-R水位反演]({{ '/projects/dual-antenna-gnss-r-water-level/' | relative_url }})
 
 2026 年 11 月 19 日，我和师弟吕睿喆来到杭州湾跨海大桥的海天一洲，安装了一套四天线 GNSS 实验设备，用于开展海面高反演实验。
 

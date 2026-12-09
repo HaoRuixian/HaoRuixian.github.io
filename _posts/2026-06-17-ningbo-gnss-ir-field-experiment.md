@@ -30,6 +30,8 @@ _styles: |
 
 <div data-lang-en markdown="1">
 
+Related projects: [Low-Cost GNSS-IR Water-Level Retrieval]({{ '/projects/low-cost-gnss-ir-water-level/' | relative_url }}) · [Dual-Antenna GNSS-R Water-Level Retrieval]({{ '/projects/dual-antenna-gnss-r-water-level/' | relative_url }})
+
 I recently traveled to Ningbo to conduct a new round of GNSS-IR field experiments at the Ningbo Hydrological Station. Building upon the encouraging results obtained during last year's campaign, this visit focused on deploying an upgraded observation platform and evaluating several new GNSS-IR configurations under real operational conditions.
 
 ## A practical motivation for GNSS-IR water-level monitoring
@@ -41,6 +43,8 @@ GNSS Interferometric Reflectometry (GNSS-IR) offers a useful non-contact complem
 </div>
 
 <div data-lang-zh markdown="1">
+
+相关项目：[低成本GNSS-IR水位反演]({{ '/projects/low-cost-gnss-ir-water-level/' | relative_url }}) · [双天线GNSS-R水位反演]({{ '/projects/dual-antenna-gnss-r-water-level/' | relative_url }})
 
 最近我前往宁波水文站开展了一次新的 GNSS-IR 现场实验。本次工作基于去年实验取得的成果，重点部署升级后的观测平台，并在真实运行环境下验证更加丰富的 GNSS-IR 观测方案。
 

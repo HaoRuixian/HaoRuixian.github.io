@@ -15,11 +15,15 @@ _styles: |
 
 <div data-lang-en markdown="1">
 
+Related project: [Low-Cost GNSS-IR Water-Level Retrieval]({{ '/projects/low-cost-gnss-ir-water-level/' | relative_url }})
+
 On October 13, 2026, we installed GNSS observation equipment at a water-level station on Xikeng Reservoir. The map below shows the station location, marked GG01.
 
 </div>
 
 <div data-lang-zh markdown="1">
+
+相关项目：[低成本GNSS-IR水位反演]({{ '/projects/low-cost-gnss-ir-water-level/' | relative_url }})
 
 2026 年 10 月 13 日，我们有机会在西坑水库的一处水位站安装 GNSS 观测设备。下图标出了水位站所在的位置，点位编号为 GG01。
 
