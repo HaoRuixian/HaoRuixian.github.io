@@ -60,7 +60,12 @@ ninja.data = [{
             },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
           title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
           description: "",
-          section: "News",},{id: "projects-tropospheric-scale-height-research",
+          section: "News",},{id: "projects-dual-antenna-gnss-r-water-level-retrieval",
+          title: 'Dual-Antenna GNSS-R Water-Level Retrieval',
+          description: "Synchronized direct and reflected observations using RHCP and LHCP antennas.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/dual-antenna-gnss-r-water-level/";
+            },},{id: "projects-tropospheric-scale-height-research",
           title: 'Tropospheric Scale-Height Research',
           description: "Regional water-vapor climatology, the global ERA5-SH dataset, and height-correction applications.",
           section: "Projects",handler: () => {
@@ -70,6 +75,11 @@ ninja.data = [{
           description: "Multi-GNSS, multi-frequency, and multi-observation GNSS-MR water-level retrieval.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/gmr-water/";
+            },},{id: "projects-low-cost-gnss-ir-water-level-retrieval",
+          title: 'Low-Cost GNSS-IR Water-Level Retrieval',
+          description: "Low-cost GNSS receivers, reflected-signal processing, and field validation for water-level retrieval.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/low-cost-gnss-ir-water-level/";
             },},{id: "projects-rtgs",
           title: 'RTGS',
           description: "Real-Time GNSS Studio for acquisition, monitoring, positioning, reflectometry, and standards-oriented data conversion.",
