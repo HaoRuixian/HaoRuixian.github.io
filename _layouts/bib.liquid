@@ -33,6 +33,8 @@
           {% assign preview_class = 'preview z-depth-1 rounded' %}
           {% if entry.preview == 'gmr-water-workflow.png' %}
             {% assign preview_class = preview_class | append: ' preview-top' %}
+          {% elsif entry.preview == 'mst-gnss-mr-workflow.png' %}
+            {% assign preview_class = preview_class | append: ' preview-natural' %}
           {% endif %}
           {%
             include figure.liquid

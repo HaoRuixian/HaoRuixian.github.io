@@ -20,3 +20,9 @@
 .publications ol.bibliography li .preview.preview-top {
   object-position: center top;
 }
+
+.publications ol.bibliography li .preview.preview-natural {
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
